@@ -1,0 +1,8 @@
+Hey {first_name},
+
+Saw {company} and noticed {pain}.
+I can help automate {area} using Python + AI.
+
+Worth a quick chat?
+
+- Christian
